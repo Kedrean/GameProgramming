@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\shirt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\shirt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\hairstyle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\hairstyle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\pants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\pants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\changechar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\changechar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\camerapancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\camerapancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|c:\\users\\rezaos\\downloads\\character-selection-main\\assets\\scipts\\charsel button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4004C3E-B6D0-F209-24EF-D24F7393A89A}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\charsel button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shirt.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\Shirt.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Shirt.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\Shirt.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Shirt.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwB8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T08:27:15.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pants.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\Pants.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Pants.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\Pants.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Pants.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T08:27:08.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Hairstyle.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\Hairstyle.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Hairstyle.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\Hairstyle.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Hairstyle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T08:27:01.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ButtonManager.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\ButtonManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\ButtonManager.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\ButtonManager.cs",
+              "RelativeToolTip": "Assets\\Scipts\\ButtonManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T08:26:52.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CharSel Button.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\CharSel Button.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\CharSel Button.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\CharSel Button.cs",
+              "RelativeToolTip": "Assets\\Scipts\\CharSel Button.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T08:20:47.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CameraPanController.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\CameraPanController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\CameraPanController.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\CameraPanController.cs",
+              "RelativeToolTip": "Assets\\Scipts\\CameraPanController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:42:30.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChangeChar.cs",
+              "DocumentMoniker": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\ChangeChar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\ChangeChar.cs",
+              "ToolTip": "C:\\Users\\RezaOS\\Downloads\\Character-Selection-main\\Assets\\Scipts\\ChangeChar.cs",
+              "RelativeToolTip": "Assets\\Scipts\\ChangeChar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T07:42:24.838Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
